@@ -25,8 +25,5 @@
 * Beispiel: CD-Sammlung
 ![image](https://github.com/user-attachments/assets/47554329-564b-4f6f-8696-e96b539c7f11)
 
-```
-| Künstlername | Geburtsdatum | CD-Titel | Label | Land-Kürzel | Land | Liedname | Spieldauer
-```
 
 
