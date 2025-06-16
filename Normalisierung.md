@@ -12,10 +12,17 @@
 
 * Beispiel zur Redundanz in Excel:
 
-* | Vorname | Nachname | PLZ   | Ort    |
-* | Pit     | Kiff     | 46325 | Borken |
-* | Till    | Muster   | 46327 | Borken |
+```
+| Vorname | Nachname | PLZ   | Ort    |
+| Pit     | Kiff     | 46325 | Borken |
+| Till    | Muster   | 46327 | Borken |
+```
 
 * In der Beispiel Tabelle widersprechen sich die Postleitzahlen. Es ist unklar, welche Postleitzahl richtig ist. In Datenbanken werden Daten widerspruchsfrei gespeichert.
+
+* Wie speichern wir Daten in einer Datenbank ab, sodass die Fehler oben vermieden werden?
+
+* Beispiel: CD-Sammlung
+* ![image](https://github.com/user-attachments/assets/47554329-564b-4f6f-8696-e96b539c7f11)
 
 
