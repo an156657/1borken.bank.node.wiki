@@ -55,4 +55,4 @@ Um 1NF zu erreichen, müssen 4 wichtige Bedingungen erfüllt werden:
 ```
 
 
-* CD-Sammlung (Künstlername, Geburtsdatum, CD-Titel, Label, Land-Kürzel, Land, Liedname, Spieldauer)
+* CD-Sammlung (_Künstlername_, Geburtsdatum, _CD-Titel_, Label, Land-Kürzel, Land, _Liedname_, Spieldauer)
