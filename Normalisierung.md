@@ -12,9 +12,9 @@
 
 * Beispiel zur Redundanz in Excel:
 
-| Vorname | Nachname | PLZ   | Ort    |
-| Pit     | Kiff     | 46325 | Borken |
-| Till    | Muster   | 46327 | Borken |
+* | Vorname | Nachname | PLZ   | Ort    |
+* | Pit     | Kiff     | 46325 | Borken |
+* | Till    | Muster   | 46327 | Borken |
 
 * In der Beispiel Tabelle widersprechen sich die Postleitzahlen. Es ist unklar, welche Postleitzahl richtig ist. In Datenbanken werden Daten widerspruchsfrei gespeichert.
 
