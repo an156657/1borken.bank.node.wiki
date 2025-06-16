@@ -10,7 +10,7 @@
 * Bei gleichzeitiger Bearbeitung sind in Excel ggf. Sperrungen der Datei möglich. 
 * In Excel sind die Daten redundant. Datenbanken vermeiden Redundanz. Redundanz bedeutet, dass Daten mehrfach gespeichert werden und sich dadurch eventuell widersprechen.
 
-* Beispiel zur Redundanz in Excel:
+## Beispiel zur Redundanz in Excel:
 
 ```
 | Vorname | Nachname | PLZ   | Ort    |
@@ -20,10 +20,35 @@
 
 * In der Beispiel Tabelle widersprechen sich die Postleitzahlen. Es ist unklar, welche Postleitzahl richtig ist. In Datenbanken werden Daten widerspruchsfrei gespeichert.
 
-* Wie speichern wir Daten in einer Datenbank ab, sodass die Fehler oben vermieden werden?
+## Wie speichern wir Daten in einer Datenbank ab, sodass die Fehler oben vermieden werden?
 
-* Beispiel: CD-Sammlung
+## Beispiel: CD-Sammlung
 ![image](https://github.com/user-attachments/assets/47554329-564b-4f6f-8696-e96b539c7f11)
 
+## Die Daten werden nun schrittweise für die Datenbank aufbereitet.
+1. Die Daten werden in die erste Normalform (1NF) gebracht. 
+2. Die Daten werden in die zweite Normalform (2NF) gebracht.
+3. Die Daten werden in die dritte Normalform (3NF) gebracht.
+
+* Es gilt: eine Tabelle ist in 3NF, wenn sie die Forderungen der 3NF erfüllt und bereits in 2NF ist.  
+* Es gilt: eine Tabelle ist in 2NF, wenn sie die Forderungen der 2NF erfüllt und bereits in 1NF ist.
+
+## Forderungen der 1NF:
+Um 1NF zu erreichen, müssen 4 wichtige Bedingungen erfüllt werden:
+* Jede Zeile muss eindeutig identifizierbar sein. Dies geschieht durch Primärschlüssel (primary key)
+* Werte in Zellen müssen atomar sein. Das heißt nicht weiter teilbar.
+* Keine Listen oder Tabellen oder Aufzählungen in einer Zelle. Keine mehrfach vorkommenden Spalten.
+
+### Wir bringen die CD-Sammlung in Schritt 1 nach 1NF:
+* Problem 1: Die Liednamen werden hier aufgezählt.
+
+* Problemlösung: Die Aufzählung wird aufgelöst, indem für jedes Lied eine weitere Zeile hinzugefügt wird.
+
+```| Künstlername | Geburtsdatum | CD-Titel       | Label | Land-Kürzel | Land     | Liedname         | Spieldauer | ```
+```| Santana      | 20-07-1947   | Best of Santana| TCM   | BRA         | Brasilien| Black magic woman| 56:32      | ```
+```| Santana      | 20-07-1947   | Best of Santana| TCM   | BRA         | Brasilien| Europa           | 56:32      | ```
+```| Santana      | 20-07-1947   | Best of Santana| TCM   | BRA         | Brasilien| Aqua Marine      | 56:32      | ```
+```| Santana      | 20-07-1947   | Best of Santana| TCM   | BRA         | Brasilien| Saba Pa Ti       | 56:32      | ```
 
 
+* CD-Sammlung (Künstlername, Geburtsdatum, CD-Titel, Label, Land-Kürzel, Land, Liedname, Spieldauer)
