@@ -43,6 +43,9 @@ Um 1NF zu erreichen, müssen 4 wichtige Bedingungen erfüllt werden:
 * Problem 1: Die Liednamen werden hier aufgezählt.
 * Problemlösung: Die Aufzählung wird aufgelöst, indem für jedes Lied eine weitere Zeile hinzugefügt wird.
 
+* Problem 2: Die Spalten müssen eindeutig identifizierbar sein-
+* Problemlösung: Künstlername + CD-Titel + Liedname werden zum zusammengesetzten pk.
+
 ```
 | Künstlername | Geburtsdatum | CD-Titel       | Label | Land-Kürzel | Land     | Liedname         | Spieldauer |
 | Santana      | 20-07-1947   | Best of Santana| TCM   | BRA         | Brasilien| Black magic woman| 56:32      |
@@ -51,7 +54,5 @@ Um 1NF zu erreichen, müssen 4 wichtige Bedingungen erfüllt werden:
 | Santana      | 20-07-1947   | Best of Santana| TCM   | BRA         | Brasilien| Saba Pa Ti       | 56:32      | 
 ```
 
-* Problem 2: Die Spalten müssen eindeutig identifizierbar sein-
-* Problemlösung: Künstlername + CD-Titel + Liedname werden zum zusammengesetzten pk.
 
 * CD-Sammlung (Künstlername, Geburtsdatum, CD-Titel, Label, Land-Kürzel, Land, Liedname, Spieldauer)
