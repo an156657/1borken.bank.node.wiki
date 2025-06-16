@@ -55,4 +55,8 @@ Um 1NF zu erreichen, müssen 4 wichtige Bedingungen erfüllt werden:
 ```
 
 
-* CD-Sammlung (_Künstlername_, Geburtsdatum, __CD-Titel__, Label, Land-Kürzel, Land, _Liedname_, Spieldauer)
+* CD-Sammlung (__Künstlername__, Geburtsdatum, __CD-Titel__, Label, Land-Kürzel, Land, __Liedname__, Spieldauer)
+
+## Forderungen der 2NF:
+* Die Tabelle muss sich bereits in der 1NF befinden.
+* Alle Nicht-Schlüssel-Attribute müssen vollständig abhängig vom Primärschlüssel der Tabelle sein.
