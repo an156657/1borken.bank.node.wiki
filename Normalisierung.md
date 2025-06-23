@@ -9,6 +9,8 @@
 * Datenbanken können viel größere Datenmengen effizienter verwalten. Excel ist begrenzt und wird ebenfalls langsam.
 * Bei gleichzeitiger Bearbeitung sind in Excel ggf. Sperrungen der Datei möglich. 
 * In Excel sind die Daten redundant. Datenbanken vermeiden Redundanz. Redundanz bedeutet, dass Daten mehrfach gespeichert werden und sich dadurch eventuell widersprechen.
+* In Datenbanken kann man verhindern, dass Daten versehentlich gelöscht werden, die an anderer Stelle noch benötigt werden.
+
 
 ## Beispiel zur Redundanz in Excel:
 
@@ -60,3 +62,24 @@ Um 1NF zu erreichen, müssen 4 wichtige Bedingungen erfüllt werden:
 ## Forderungen der 2NF:
 * Die Tabelle muss sich bereits in der 1NF befinden.
 * Alle Nicht-Schlüssel-Attribute müssen vollständig abhängig vom Primärschlüssel der Tabelle sein.
+* Für jedes Nicht-Schlüssel-Attribut wird die Frage gestellt: Können sie mir den Wert nennen, wenn ich nur einen Teil des zusammengesetzten Primärschlüssels gebe?
+
+* Konkret: Können sie mir das Geburtsdatum nennen, wenn ich den Künstlername Santana gebe?
+* Antwort: Ja. Also hängt das Geburtsdatum nur vom Künstlernamen ab.
+
+* Wenn die Antwort "Ja" ist, dann wird jetzt das Nicht-Schlüssel-Attribut in eine neue Tabelle verschoben.
+* Der Künstlername wird zu Primärschlüssel-Attribut der neuen Tabelle.
+* Die Tabellen sehen jetzt so aus:
+* CD-Sammlung (__Künstlername__, __CD-Titel__, __Liedname__)
+
+* Künstler (__Künstlername__, Geburtsdatum)
+
+* KünstlerCD (__Künstlername__, __CD-Titel__, Label, Land-Kürzel, Land, Spieldauer)
+
+## Forderungen der 3NF:
+* Tabelle muss in 2NF sein.
+* Es darf keine Abhängigkeiten zwischen Nicht-Schlüssel-Attributen geben.
+* Für jedes Nicht-Schlüssel-Attribut ist die Frage: Können sie mir den Wert nennen, wenn ich den Wert eines anderen Nicht-Schlüssel-Attribut gebe?
+* Konkret: Können sie mir das Land nennen, wenn ich ... gebe?
+
+
