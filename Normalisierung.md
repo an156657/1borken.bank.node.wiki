@@ -83,7 +83,15 @@ Um 1NF zu erreichen, müssen 4 wichtige Bedingungen erfüllt werden:
 * Konkret: Können sie mir das Land nennen, wenn ich ihnen "DE" gebe?
 
 ´´´ 
-3NF CD-Sammlung (__Künstlername__, __CD-Titel__, __Liedname__)
-3NF Künstler (__Künstlername__, Geburtsdatum)
-3NF KünstlerCD (__Künstlername__, __CD-Titel__, Label, Land-Kürzel, Land, Spieldauer)
+* 3NF CD-Sammlung (__Künstlername__, __CD-Titel__, __Liedname__)
+* 3NF Künstler (__Künstlername__, Geburtsdatum)
+* 3NF KünstlerCD (__Künstlername__, __CD-Titel__, Label, Spieldauer)
+* 3NF Land (__Land-Kürzel__, Land)
+* 3NF Label (__Label__, Land-Kürzel)
 ´´´ 
+
+* Die Tabelle CD-Sammlung hat keine Nicht-Schlüssel-Attribute. Also ist die Tabelle automatisch in 3NF, sobald sie in 2NF ist.
+* Die Tabelle Künstler hat nur ein Nicht-Schlüssel-Attribut. Also ist die Tabelle automatisch in 3NF, sobald sie in 2NF ist.
+* Das Land ist abhängig vom Land-Kürzel. Konkret: Wenn ich "DE" gebe, dann ist die Antwort eindeutig "Deutschland".
+* Das abhängige Attribut wird nun ausgeschnitten und in eine neue Tabelle eingefügt.
+* Dasjenige Attribut, von dem das abhängige abhängt, wird zum Schlüssel in der neuen Tabelle.
