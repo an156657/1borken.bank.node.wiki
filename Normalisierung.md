@@ -70,16 +70,20 @@ Um 1NF zu erreichen, müssen 4 wichtige Bedingungen erfüllt werden:
 * Wenn die Antwort "Ja" ist, dann wird jetzt das Nicht-Schlüssel-Attribut in eine neue Tabelle verschoben.
 * Der Künstlername wird zu Primärschlüssel-Attribut der neuen Tabelle.
 * Die Tabellen sehen jetzt so aus:
-* CD-Sammlung (__Künstlername__, __CD-Titel__, __Liedname__)
+´´´
+2NF CD-Sammlung (__Künstlername__, __CD-Titel__, __Liedname__)
+2NF Künstler (__Künstlername__, Geburtsdatum)
+2NF KünstlerCD (__Künstlername__, __CD-Titel__, Label, Land-Kürzel, Land, Spieldauer)
 
-* Künstler (__Künstlername__, Geburtsdatum)
-
-* KünstlerCD (__Künstlername__, __CD-Titel__, Label, Land-Kürzel, Land, Spieldauer)
-
-## Forderungen der 3NF:
+´´´
+## Forderungen der 3NF nach Codd
 * Tabelle muss in 2NF sein.
 * Es darf keine Abhängigkeiten zwischen Nicht-Schlüssel-Attributen geben.
 * Für jedes Nicht-Schlüssel-Attribut ist die Frage: Können sie mir den Wert nennen, wenn ich den Wert eines anderen Nicht-Schlüssel-Attribut gebe?
-* Konkret: Können sie mir das Land nennen, wenn ich ... gebe?
+* Konkret: Können sie mir das Land nennen, wenn ich ihnen "DE" gebe?
 
-
+´´´ 
+3NF CD-Sammlung (__Künstlername__, __CD-Titel__, __Liedname__)
+3NF Künstler (__Künstlername__, Geburtsdatum)
+3NF KünstlerCD (__Künstlername__, __CD-Titel__, Label, Land-Kürzel, Land, Spieldauer)
+´´´ 
